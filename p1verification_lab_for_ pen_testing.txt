@@ -1,0 +1,69 @@
+1. Download VirtualBox from the official website.
+2. Follow the installation prompts according to your operating system
+(Windows/Linux/Mac).
+3. Once installed, launch VirtualBox.
+
+
+Step 2: Set Up Kali Linux Virtual Machine
+Now that VirtualBox is installed, we'll set up a Kali Linux VM. Kali Linux comes
+pre-configured with a wide range of penetration testing tools, making it the perfect
+platform for ethical hacking.
+1. Download the Kali Linux ISO from Kali’s official site.
+2. Open VirtualBox and click "New" to create a new virtual machine.
+3. Name your machine (e.g., "Kali Linux"), set the type to Linux, and choose Debian
+(64-bit) as the version.
+4. Allocate at least 2 GB of RAM (4 GB recommended) for the VM.
+5. Create a virtual hard disk by choosing "Create a virtual hard disk now" and
+allocate at least 30 GB of space.
+6. Once created, go to Settings > Storage and load the Kali Linux ISO by
+selecting "Empty" under the Controller and clicking the small disk icon to browse
+and attach the ISO.
+7. Start the VM and follow the installation prompts to install Kali Linux on the virtual
+disk.
+After the installation, restart the virtual machine, and you'll have a working Kali
+Linux environment.
+
+
+Step 3: Install and Configure Kali Linux
+Once Kali Linux is installed, there are a few configuration steps to ensure it's ready
+for penetration testing.
+Update Kali Linux:
+sudo apt update && sudo apt upgrade -y
+Install Additional Tools: Kali Linux comes pre-installed with many tools, but you
+may want to add others depending on your needs.
+sudo apt-get install net-tools
+sudo apt-get install openvas
+Enable SSH: SSH is important for remote access to your lab environment.
+sudo systemctl enable ssh
+sudo systemctl start ssh
+
+
+Step 4: Networking Configuration for Lab Isolation
+To ensure your lab is isolated from your host network (for safety), configure your
+network adapters:
+ Host-only Adapter: This setting isolates your VMs from the internet while still
+allowing them to communicate with each other.
+ NAT Network: This allows the VMs to access the internet while remaining separate
+from your main network. This is useful when you need to download tools or updates
+during testing.
+To configure, go to Settings > Network for each VM, and select "Host-only
+Adapter" or NAT Network under Adapter 1.
+
+
+Step 5: Testing the Setup
+Once the setup is complete, test your lab by performing a basic scan from Kali Linux
+against the target machine:
+Open a Terminal in Kali Linux.
+Use Nmap to scan the target machine’s IP:
+nmap -sV [target_ip]
+If Nmap returns open ports and services, your lab setup is functional.
+
+
+
+
+
+
+
+
+
+

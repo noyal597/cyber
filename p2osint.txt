@@ -1,0 +1,48 @@
+1 Open cmd as Admin
+
+ping www.certifiedhacker.com
+ping www.certifiedhacker.com -f -l 1500
+ping www.certifiedhacker.com -f -l 1300
+ping www.certifiedhacker.com -f -l 1473
+ping www.certifiedhacker.com -f -l 1472
+ping www.certifiedhacker.com -i 3
+
+tracert ping certifiedhacker.com
+ping www.certifiedhacker.com -i 2 -n 1
+ping www.certifiedhacker.com -i 3 -n 1
+ping www.certifiedhacker.com -i 4 -n 1
+ping www.certifiedhacker.com -i 15 -n 1
+ping www.certifiedhacker.com -i 20 -n 1
+ping www.certifiedhacker.com -i 24 -n 1
+
+2 open new cmd as admin
+
+nslookup
+
+set type=a
+www.certifiedhacker.com 
+
+set type=name
+certifiedhacker.com 
+
+set type=a
+nsl.bluehost.com
+
+
+3 Hping3: -
+Go to Kali > Go on terminal
+Command: 
+hping3 -c 3 192.168.21.129
+hping3 --scan 1-3000 -S 192.168.21.129
+hping3 192.168.21.129 --udp --rand-source --data 500
+
+4 Kali menu > Go To Wireshark > select the network ( eth0)
+
+hping3 192.168.21.129 --udp --rand-source --data 500
+hping3 -S 192.168.21.129 -p 80 -c 5
+hping3 192.168.21.129 --flood
+
+
+
+
+

@@ -1,0 +1,21 @@
+Go to kali window > click on kali symbol > go to exploitation tool > and go to setoolkit sub
+menu
+
+
+After Opening Setoolkit
+set> 1 (1st option Social-engineering Attack)
+set> 2nd option (website attack vectors)
+set> click on 3rd option (credential Harvestor Attack method)
+set> 2nd option Then Click on Site Cloner
+
+Ip addess for post back in harvester/tabnabbing: 192.168.15.128
+
+clone the website by typing its url: http://www.facebook.com
+
+Go to google> type the address assigned in output section in the form of ip-adress
+in white color output
+
+
+output: would be in red as we have created a clone.
+
+

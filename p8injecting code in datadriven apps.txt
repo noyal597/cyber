@@ -1,0 +1,7 @@
+chrome search: testfire.net 
+
+Click on online backing login > enter any usename and password > access denied
+
+After that enter a usename : ‘ OR 1=1 -- 
+
+and any password you get access of a portal
